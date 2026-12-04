@@ -1,0 +1,38 @@
+#cnt{
+    display: block;
+    text-align: center;
+    color:#7FFF00;
+    font-size: 12em;
+    font-family:Helvetica;
+}
+#bc{
+    text-align: center;
+}
+.but{
+    padding:10px 20px;
+    font-size: 20px;
+    margin: 5px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+#dec{
+    border-color: rgb(255, 255, 255);
+}
+#dec:hover{
+    background-color: rgb(243, 50, 50);
+}
+#inc{
+    border-color: rgb(255, 255, 255);
+}
+#inc:hover{
+    background-color: rgb(72, 220, 247);
+}
+#res{
+    border-color: rgb(255, 255, 255);
+}
+#res:hover{
+    background-color: rgb(251, 255, 30);
+}
+body{
+    background-color: black;
+}
