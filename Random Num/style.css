@@ -1,0 +1,17 @@
+body{
+    font-family: Verdana;
+    text-align: center;
+    background-color: black;
+}
+#but{
+    font-size: 3em;
+    padding:5px 25px;
+    border-radius: 5px;
+}
+.myla{
+    display: block;
+    font-size: 4em;
+   
+    background: linear-gradient(135deg, #080016, #240638, #100322, #3b0a59);
+    color: linear-gradient(135deg, #ffffff, #f5f5f5, #e8e8e8, #ffffff);;
+}
